@@ -1,0 +1,84 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+next-env.d.ts
+/dist/
+/.wrangler/
+/.sites-runtime/
+/outputs/
+/work/
+/.venv/
+/data/jobs/
+/data/imports/
+/data/secrets/
+/data/config/provider.json
+/data/publications/
+/tools/ffmpeg/
+__pycache__/
+*.pyc
+
+# Keep media, credentials, generated files, and local tool state out of Git
+/.openai/
+/data/
+/tools/
+/artifacts/
+/logs/
+*.tsbuildinfo
+*.log
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-wal
+*.db-shm
+*.key
+*.p12
+*.pfx
+.npmrc
+.netrc
+credentials.json
+secrets.json
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.zip
+*.rar
+*.7z
+*.exe
